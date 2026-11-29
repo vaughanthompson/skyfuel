@@ -93,6 +93,22 @@
 
 
 
+    $('.showMobileContent').click(function(){
+        const $el = $(this);
+        const isToggled = $el.data('toggled');
+        if (isToggled) {
+                $el.html('Close');
+            } else {
+                $el.html('Read more');
+            }
+        $el.data('toggled', !isToggled);
+        $(this).toggleClass('close');
+        $(this).closest('div.mobileControlContainer').find('div.hideMobileContent').slideToggle();
+        return false;
+    });
+
+
+
 
 
 

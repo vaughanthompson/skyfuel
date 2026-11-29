@@ -460,11 +460,13 @@ p.spaced
         font-size: 1.1em
         line-height: 1.15em
         letter-spacing: -0.01em
+    .mobileControlContainer h6
+        font-weight: 450
+        color: black
     p
         font-weight: 450
         font-size: 1em
         line-height: 1.4em
-        //letter-spacing: -0.01em
         margin-bottom: 0.3em
 
 @media lgdesktopRule
@@ -712,11 +714,15 @@ a.triggerCats i,
     transition: 0.3s
 
 a.triggerCats.active i
-    rotate: 90deg    
+    rotate: 90deg 
 
 @media phoneRule
     article.shopCat,
     article.shopCat section
         padding-top: 0
     article.shopCat
+        display: none
+
+@media phoneRule
+    div.hideMobileContent
         display: none

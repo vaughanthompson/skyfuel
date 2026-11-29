@@ -166,6 +166,10 @@ hr {
   border: none;
   border-bottom: 1px solid #0085bb;
 }
+hr.brand2 {
+  border: none;
+  border-bottom: 1px solid #00d4fe !important;
+}
 hr.thick {
   border: none;
   border-bottom: 5px solid #00d4fe !important;
@@ -3747,10 +3751,10 @@ article.threeCol > div {
   -o-box-lines: multiple;
   -ms-flex-wrap: wrap;
   flex-wrap: wrap;
-  -webkit-box-pack: justify;
-  -o-box-pack: justify;
-  -ms-flex-pack: justify;
-  justify-content: space-between;
+  -webkit-box-pack: distribute;
+  -o-box-pack: distribute;
+  -ms-flex-pack: distribute;
+  justify-content: space-around;
   row-gap: 1.5vw;
 }
 article.doubleCol section {
@@ -3764,8 +3768,8 @@ article.doubleCol section {
 }
 @media screen and (min-width: 1100px) {
   article.doubleCol section {
-    -ms-flex-preferred-size: 46%;
-        flex-basis: 46%;
+    -ms-flex-preferred-size: 45%;
+        flex-basis: 45%;
   }
 }
 @media screen and (min-width: 750px) and (max-width: 1100px) {
@@ -4445,6 +4449,10 @@ p.spaced {
     line-height: 1.15em;
     letter-spacing: -0.01em;
   }
+  .mobileControlContainer h6 {
+    font-weight: 450;
+    color: #000;
+  }
   p {
     font-weight: 450;
     font-size: 1em;
@@ -4852,6 +4860,11 @@ a.triggerCats.active i {
     display: none;
   }
 }
+@media screen and (max-width: 750px) {
+  div.hideMobileContent {
+    display: none;
+  }
+}
 .icon2 {
   font-size: 120%;
   line-height: 1em;
@@ -5156,6 +5169,12 @@ a.ctaButton:hover,
   transition: 0.2s;
   font-size: 1.1em;
   color: #0085bb;
+}
+.ctaMinimal.showMobileContent::after {
+  content: "\ed38";
+}
+.ctaMinimal.showMobileContent.close::after {
+  content: "\eefa";
 }
 .ctaMinimal:hover::after {
   right: -10px;
@@ -5690,6 +5709,9 @@ a.ctaButton:hover,
   }
   .mobOverride .masthead.bannerInnerContent {
     height: 65vh;
+  }
+  .mobOverrideSmall .masthead.bannerInnerContent {
+    height: 50vw;
   }
 }
 @media screen and (min-width: 750px) and (max-width: 1100px) {

@@ -100,7 +100,7 @@
             <div class="">
                 <section class="fullW">
                     <div class="goLeft">
-                        <h2 class="h3 balanced">Avgas and Jet A-1 Bulk Deliveries</h2>
+                        <h2 class="h3 balanced">Avgas and <span class="nowrap">Jet A-1</span> Bulk Deliveries</h2>
                         <br>
 
                     </div>
@@ -112,7 +112,7 @@
         <article class=" noPadTop noPadBottom">
             <div class="restrictWidth brandBorder2">
                 <section class="fullW">
-                    <div class="banner heroBanner picturefill-background borderRadius">
+                    <div class="banner heroBanner picturefill-background borderRadius mobOverrideSmall">
                         <div class="bannerGradient ">
                             <div class="bannerContent">
                                 <div class="bannerInnerContent masthead">
@@ -124,7 +124,8 @@
                                 </div>
                             </div>
                         </div>
-                        <span data-src="/images/misc/misc2-long.jpg" data-media="(min-width: 1100px)"></span>
+                        <span data-src="/images/refueling-services/refueling-1.jpg"></span>
+                        <span data-src="/images/refueling-services/refueling-1-long.jpg" data-media="(min-width: 1100px)"></span>
                     </div>
                 </section>
             </div>
@@ -133,23 +134,38 @@
         <span class="spacer spacer3"></span>
 
     <article class="content alignTop doubleCol noPadTop ">
-            <div class="restrictWidth">
+            <div class="restrictWidth mobileControlContainer">
                 <section>
-                    <div class="goLeft">
+                    <div class="goLeft noPadBottomMob">
                         <h6>With regular delivery runs for both Avgas and Jet A-1, we ensure timely and reliable supply to meet your aviation fuel needs.</h6>
                         <br>
-                        <p>While our primary focus remains on servicing New South Wales, we are well-equipped to support projects or ongoing work elsewhere nationally. Simply share your requirements with us, and our dedicated team will gladly provide a customized quotation tailored to your specific needs. At Skyfuel, we are committed to delivering flexible solutions that meet the unique demands of your operations, regardless of location.</p>
-                        <p>In addition to bulk fuel deliveries, Skyfuel offers a comprehensive range of services, including specialized vehicles, equipment, maintenance, and fuel storage solutions, tailored to your specific requirements.</p>
-                        
+
+                        <span>
+                            <a href="/" class="ctaMinimal showMobileContent" data-toggled="Close">Read more</a>
+                        </span>
+
+                        <div class="hideMobileContent">
+                            <br class="m">
+                            <p>While our primary focus remains on servicing New South Wales, we are well-equipped to support projects or ongoing work elsewhere nationally. Simply share your requirements with us, and our dedicated team will gladly provide a customized quotation tailored to your specific needs. </p>
+                            <p>At Skyfuel, we are committed to delivering flexible solutions that meet the unique demands of your operations, regardless of location.</p>
+                            <p>In addition to bulk fuel deliveries, Skyfuel offers a comprehensive range of services, including specialized vehicles, equipment, maintenance, and fuel storage solutions, tailored to your specific requirements.</p>
+                        </div>
                     </div>
                 </section>
 
                 <section>
-                    <div class="goLeft">
-                        <p>All our vehicles are equipped with drum refilling kits, allowing customers to have their drums refilled on-site, minimizing double handling and associated costs.</p>
-                        <p>Moreover, Skyfuel offers tank and bulk equipment leases or purchase agreements to its customers, further enhancing operational flexibility and cost-effectiveness.</p>
-                        <p>Our 'milk-run' delivery approach enables small bulk deliveries, making it a viable option for owners of small facilities who would otherwise rely on drums.</p>
-                        <p>Every delivery from Skyfuel is accompanied by a Quality Release Certificate, ensuring the highest standards of product integrity and service excellence. From 1,000 to 33,000 liters, no job is too small for Skyfuel. Let us exceed your expectations and fuel your success.</p>
+                    <div class="goLeft noPadTopMob">
+
+                        <div class="hideMobileContent">
+                            <p>All our vehicles are equipped with drum refilling kits, allowing customers to have their drums refilled on-site, minimizing double handling and associated costs.</p>
+                            <p>Moreover, Skyfuel offers tank and bulk equipment leases or purchase agreements to its customers, further enhancing operational flexibility and cost-effectiveness.</p>
+                            <p>Our 'milk-run' delivery approach enables small bulk deliveries, making it a viable option for owners of small facilities who would otherwise rely on drums.</p>
+                            <p>Every delivery from Skyfuel is accompanied by a Quality Release Certificate, ensuring the highest standards of product integrity and service excellence. From 1,000 to 33,000 liters, no job is too small for Skyfuel. Let us exceed your expectations and fuel your success.</p>
+                            <br class="m">
+                        </div>
+                        <span>
+                            <hr class="brand2">
+                        </span>
                     </div>
                 </section>
 
@@ -409,49 +425,6 @@
 
 
 
-<script type="text/javascript">
-        $(document).ready(function() {
-        // Configuration for the intersection observer
-        const options = {
-            root: null, // Uses the viewport
-            threshold: 0.1 // Triggers when 10% of the element is visible
-        };
-
-        const observer = new IntersectionObserver(function(entries, observer) {
-            entries.forEach(entry => {
-                // Check if the element is in view
-                if (entry.isIntersecting) {
-                    const $this = $(entry.target);
-                    const countTo = parseInt($this.attr('data-target'));
-                    
-                    // Animate the custom 'count' property from 0 to target
-                    $({ countNum: 0 }).animate({
-                        countNum: countTo
-                    }, {
-                        duration: 1000, // Animation duration in milliseconds
-                        easing: 'swing',
-                        step: function() {
-                            // Update the text on every step of the animation
-                            $this.text(Math.floor(this.countNum));
-                        },
-                        complete: function() {
-                            // Ensure it displays the exact final number
-                            $this.text(this.countNum);
-                        }
-                    });
-
-                    // Stop observing after the animation triggers once
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, options);
-
-        // Attach the observer to all elements with the 'counter' class
-        $('.counter').each(function() {
-            observer.observe(this);
-        });
-    });
-    </script>
 
     
 
