@@ -159,7 +159,7 @@ a.cta:hover::after
     letter-spacing: 0 
     display: inline-block
     background-color: brand2
-    box-shadow: 0 5px 25px 0px blackAlp20
+    //box-shadow: 0 5px 25px 0px blackAlp20
     border-radius: 20px 0 20px 0
     //transition: 0.3s
     padding: 16px 20px 16px 20px !important 
@@ -213,6 +213,48 @@ a.ctaButton:hover,
 
 .ctaBtn 
     display: inline-block
+
+.ctaMinimal,
+.ctaMinimal:visited {
+    color: brand1
+    text-decoration: none !important
+    font-weight: 700
+    font-size: 1.1em
+    letter-spacing: 0
+    padding-right: 10px;
+    padding-left: 0;
+    padding-bottom: 5px;
+    text-align: left;
+    background-color: rgba(255,255,255,0.0);
+    border: 2px solid rgba(255,255,255,0);
+    border-radius: 0;
+    display: inline-block
+}
+@media phoneRule
+    .ctaMinimal
+        min-width: 10%
+        display: inline-block
+
+.ctaMinimal:hover
+    border-bottom: 2px solid brand2
+    color: brand2 !important
+
+.ctaMinimal::after {
+    font-family: 'icomoon';
+    content: "\ecc2";
+    position: relative;
+    right: -3px;
+    bottom: -2px;
+    font-size: 0.9em;
+    margin-top: 0.1em;
+    transition: 0.2s;
+    font-size: 1.1em
+    color: brand3
+}
+.ctaMinimal:hover::after {
+    right: -10px;
+    color: brand2
+}
 
 
 

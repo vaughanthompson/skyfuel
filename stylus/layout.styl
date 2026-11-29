@@ -1668,13 +1668,16 @@ article.content section > div.gridRows a
 article.doubleCol > div
 article.threeCol > div
     flex-wrap: wrap
-    justify-content: center
+    // justify-content: center
+    justify-content: space-between
     row-gap: padStd
+    
 article.doubleCol section
+    {test}
     @media tabletRule
         flex-basis: 45%
     @media dtrigger
-        flex-basis: 43%
+        flex-basis: 46%
 article.doubleCol section > div 
     //padding: 0
     //margin: 0
@@ -1738,7 +1741,16 @@ article.content section > div.gridRows.noGap div.gridItem
     border-radius: 0 0 20px 20px
     border: 1px solid brand2
     border-top:none
-    padding: padStd padM padStd padStd !important
+    padding: padStd padStd padStd padStd !important
+    flex:1
+    @media phoneRule
+        padding: padL !important
+        margin-bottom: 2em
+
+.brandBorder2
+    border-radius: 20px 0
+    border: 1px solid brand2
+    padding: padStd padStd padStd padStd !important
     flex:1
     @media phoneRule
         padding: padL !important
