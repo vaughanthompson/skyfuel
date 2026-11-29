@@ -4420,6 +4420,9 @@ footer p {
 p.spaced {
   line-height: 1.8em;
 }
+.content p {
+  margin-bottom: 1em;
+}
 @media screen and (max-width: 750px) {
   h1 {
     font-size: 3em;
