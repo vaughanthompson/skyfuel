@@ -133,7 +133,8 @@ table.listItems a:link, table.listItems a:visited
 ul.rowItem .ctaButton,
 table.listItems .ctaButton
     text-decoration: none !important
-
+.noBullet
+    list-style-type: none
 ul.rowItem
     margin: 0
 
@@ -429,7 +430,7 @@ h5, .h5
 h6, .h6
     font-weight: 700
     font-size: 1.2em
-    line-height: 1.1em
+    line-height: 1.2em
     letter-spacing: -0.01em
 p
     font-weight: 450
@@ -732,6 +733,7 @@ a.triggerCats.active i
 @media phoneRule
     div.hideMobileContent
         display: none
+
 
 @media dtrigger
     div.inpageNav
