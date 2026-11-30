@@ -412,6 +412,9 @@ div.picturefill-background {
 div.picturefill-background.contain {
   background-size: contain;
 }
+div.picturefill-background.boostHeight {
+  background-size: auto 130%;
+}
 div.picturefill-background.width80 {
   background-size: 80% auto;
 }
