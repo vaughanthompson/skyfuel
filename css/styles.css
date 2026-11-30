@@ -5159,6 +5159,10 @@ a.ctaButton:hover,
   border-radius: 0;
   display: inline-block;
 }
+.ctaMinimal.rev,
+.ctaMinimal.rev:visited {
+  color: #fff;
+}
 @media screen and (max-width: 750px) {
   .ctaMinimal {
     min-width: 10%;
@@ -5181,6 +5185,9 @@ a.ctaButton:hover,
   transition: 0.2s;
   font-size: 1.1em;
   color: #0085bb;
+}
+.ctaMinimal.rev::after {
+  color: #00d4fe;
 }
 .ctaMinimal.showMobileContent::after {
   content: "\ed38";

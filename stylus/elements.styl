@@ -230,6 +230,10 @@ a.ctaButton:hover,
     border-radius: 0;
     display: inline-block
 }
+.ctaMinimal.rev,
+.ctaMinimal.rev:visited
+    color: white
+
 @media phoneRule
     .ctaMinimal
         min-width: 10%
@@ -251,6 +255,8 @@ a.ctaButton:hover,
     font-size: 1.1em
     color: brand3
 }
+.ctaMinimal.rev::after
+    color: brand2
 .ctaMinimal.showMobileContent::after 
     content: "\ed38";
 .ctaMinimal.showMobileContent.close::after 
