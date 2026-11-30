@@ -697,17 +697,17 @@ body > footer a.activeLink
 
 a.triggerCats,
 .inpageNav a
-    padding: padL padXS padXS 0
+    padding: 1.1em 0 0.1em 0
     margin: 1em marXL
     display: block
     font-weight: 700
     border-top: 1px solid brand2
 .inpageNav a
-    padding: padL 0 padXS 0 
+    padding: 1.1em 0 0.1em 0 
     margin: 1em 0
     text-align: left   
 .inpageNav a:last-of-type
-    padding-bottom: padL
+    padding-bottom: 1.1em
     border-bottom: 1px solid brand2
 a.triggerCats i,
 .inpageNav a i
@@ -731,3 +731,7 @@ a.triggerCats.active i
 @media phoneRule
     div.hideMobileContent
         display: none
+
+@media dtrigger
+    div.inpageNav
+        padding-right: padL
