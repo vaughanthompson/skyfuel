@@ -423,6 +423,7 @@ div.picturefill-background.right {
 }
 @media screen and (max-width: 750px) {
   div.picturefill-background.mobOverride {
+    background-size: contain;
     background-position: center 120%;
   }
 }
