@@ -3984,7 +3984,7 @@ nav a:visited.activeLink {
 #navHeader a:visited,
 footer a:link,
 footer a:visited {
-  color: #00d4fe;
+  color: #00d4fe !important;
 }
 footer a:link,
 footer a:visited {
@@ -4119,16 +4119,23 @@ ul {
   margin-bottom: 2em;
   padding-left: 0;
   padding-right: 0;
+  color: #000;
+  font-weight: 450;
 }
 ul li {
   font-size: 1em;
-  line-height: 1.4em;
+  line-height: 1.3em;
   margin-bottom: 0em;
-  list-style-type: none;
-  padding-bottom: 1.1em;
-  padding-top: 1em;
+  margin-left: 1em;
+  list-style-type: disc;
+  padding-bottom: 0;
+  padding-top: 0.5em;
   padding-right: 1em;
-  border-bottom: 1px solid #00d4fe;
+}
+@media screen and (max-width: 750px) {
+  ul li {
+    list-style-type: none;
+  }
 }
 ul li:last-child {
   border-bottom: none;
@@ -4401,7 +4408,7 @@ h5,
 .h5 {
   font-weight: 700;
   font-size: 1.3em;
-  line-height: 1em;
+  line-height: 1.1em;
 }
 h6,
 .h6 {
@@ -4497,10 +4504,6 @@ p.spaced {
   h5 {
     font-size: 1.1em;
   }
-}
-main .content li {
-  font-size: 1.1em;
-  line-height: 1.4em;
 }
 a.siteLogo:hover {
   cursor: pointer;

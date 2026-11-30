@@ -73,7 +73,7 @@ a.cart
 #navHeader a:visited,
 footer a:link,
 footer a:visited
-    color: brand2
+    color: brand2 !important
 footer a:link,
 footer a:visited
     text-decoration: underline
@@ -210,16 +210,21 @@ ul
     margin-bottom: 2em
     padding-left: 0
     padding-right: 0
+    color: black
+    font-weight: 450
 
 ul li
     font-size: 1em
-    line-height: 1.4em
+    line-height: 1.3em
     margin-bottom: 0em
-    list-style-type: none
-    padding-bottom: 1.1em
-    padding-top: 1em
+    margin-left: 1em
+    list-style-type: disc
+    padding-bottom: 0
+    padding-top: 0.5em
     padding-right: 1em
-    border-bottom: 1px solid brand2
+    @media phoneRule
+        list-style-type: none
+    //border-bottom: 1px solid brand2
 ul li:last-child
     border-bottom: none
 /*ul li:first-child
@@ -420,7 +425,7 @@ h4, .h4
 h5, .h5
     font-weight: 700
     font-size: 1.3em
-    line-height: 1em
+    line-height: 1.1em
 h6, .h6
     font-weight: 700
     font-size: 1.2em
@@ -499,11 +504,11 @@ p.spaced
 p, li, a, td
     //line-height: 125%
 
-
+/*
 main .content li
     font-size: 1.1em
     line-height: 1.4em
-
+*/
 
 
 a.siteLogo:hover
