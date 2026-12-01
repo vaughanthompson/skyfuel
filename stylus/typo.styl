@@ -535,7 +535,8 @@ strong
 div.fullW p
     text-wrap: balance !important
 
-
+.spaceLines2em
+    line-height: 2em
 
 
 
@@ -744,6 +745,11 @@ nav.sideBarNav
     max-width: 300px
     margin-bottom: 2em
     margin-top: 1em
+nav.sideBarNav a:link,
+nav.sideBarNav a:visited
+    color: brand1
+nav.sideBarNav a:hover
+    color: brand2
 nav.sideBarNav a
     padding: 5px 7px 5px 8px
 nav.sideBarNav a    
@@ -757,6 +763,14 @@ nav.sideBarNav a.activeLink
     align-self: stretch
     padding-top: 7px
     padding-bottom: 7px
+    clip-path: polygon(
+        0 0%,                 /* Top-left inner corner */
+        calc(100% - 15px) 0%,    /* Top-right inner corner */
+        100% 50%,                /* Right point tip */
+        calc(100% - 15px) 100%,  /* Bottom-right inner corner */
+        0 100%,               /* Bottom-left inner corner */
+        0% 50%                   /* Left point tip */
+    );
 nav.sideBarNav a span
     text-decoration: underline
     margin-right: 1em
