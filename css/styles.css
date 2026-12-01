@@ -4411,10 +4411,11 @@ h6,
 }
 p {
   font-weight: 450;
-  font-size: 1em;
+  font-size: 1.05em;
   line-height: 1.3em;
   letter-spacing: -0.01em;
   margin: 0;
+  margin-bottom: 1em;
   color: #000;
 }
 footer p {
@@ -4422,9 +4423,6 @@ footer p {
 }
 p.spaced {
   line-height: 1.8em;
-}
-.content p {
-  margin-bottom: 1em;
 }
 @media screen and (max-width: 750px) {
   h1 {
