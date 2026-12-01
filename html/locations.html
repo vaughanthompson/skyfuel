@@ -187,25 +187,69 @@
 
 
                     <div class="goLeft">
-                        <h2>Rosehill</h2>
-                        <br>
-                        <h4>Head Office / AeroShell Retail Outlet</h4>
-                        <br>
 
-                        <p class="spaceLines2em">
-                            <i class="icon5  icon-location_pin brand2color"></i>&nbsp;Gate 2, Durham Street, Rosehill<br>
-                            <i class="icon5  icon-access_time brand2color"></i>&nbsp;Mon-Fri 8am - 4pm<br>
-                            <i class="icon5 icon-phone brand2color"></i>&nbsp; <a href="tel:0297082224">02 9708 2224</a><br>
-                        </p>
-                        
+                        <div class="simpleFlex alignTop flexSpaced">
+                            <div>
+                                <h2>Rosehill</h2>
+                                <br>
+                                <h4>Head Office / AeroShell Retail Outlet</h4>
+                                <br>
 
-                        <p>Skyfuel has a depot at Rosehill where you can purchase lubes. Prior communication is recommended as the Depot is only open Monday - Friday from 0800-1600, however, there are some days where we may be closed, please call first.</p>
-                        <p>You can still purchase fuel at Bankstown on your Skyfuel account with Viva Energy. You will need your Viva Fuel 2 Sky Carnet Card.</p>
-                    
+                                <p class="spaceLines2em">
+                                    <i class="icon5  icon-location_pin brand2color"></i>&nbsp;Gate 2, Durham Street, Rosehill<br>
+                                    <i class="icon5  icon-access_time brand2color"></i>&nbsp;Mon-Fri 8am - 4pm<br>
+                                    <i class="icon5 icon-phone brand2color"></i>&nbsp; <a href="tel:0297082224">02 9708 2224</a><br>
+                                </p>
+
+                                <p>Skyfuel has a depot at Rosehill where you can purchase lubes. Prior communication is recommended as the Depot is only open Monday - Friday from 0800-1600, however, there are some days where we may be closed, please call first.</p>
+                                <p>You can still purchase fuel at Bankstown on your Skyfuel account with Viva Energy. You will need your Viva Fuel 2 Sky Carnet Card.</p>
+                            </div>
+                            
+                            <div>
+
+                                
+                                
+                                <div class="slickSlider productSlider" style="width:400px">
+                                    <div class="item">
+                                        <div style="width:400px">
+                                            <div class="imageThumb" style="background-image:url(/images/masthead/range-shot@2x.webp);">
+                                            &nbsp;
+                                            </div>
+                                        </div>
+                                    </div> 
+                                    <div class="item">
+                                        <div style="width:400px">
+                                            <div class="imageThumb" style="background-image:url(/images/products/pr-kk-wfp.jpg);">
+                                            &nbsp;
+                                            </div>
+                                        </div>
+                                    </div>   
+                                </div>
+                                
+                                <!-- controller carousel-->
+                                <div class="slideThumbsControl">
+                                    <div class="slickSlider slideThumbs">
+                                        <div class="item">
+                                            <div class="slideThumbLink">
+                                                <div class="imageHolder" style="background-image: url(/images/masthead/range-shot@2x.webp);">&nbsp;</div>
+                                            </div>
+                                        </div> 
+                                        <div class="item">
+                                            <div class="slideThumbLink">
+                                                <div class="imageHolder" style="background-image: url(/images/products/pr-kk-wfp@0.5x.jpg);">&nbsp;</div>
+                                            </div>
+                                        </div> 
+                                    </div>
+                                </div>
+                                
+
+                            </div>
+                        </div>
+
                     </div>
                     
+
                 </section>
-                
             </div>
         </article>
 
@@ -230,11 +274,7 @@
 
 
 
-
-
-
-
-
+                        
 
 
 
@@ -293,6 +333,24 @@
                 fade:true,
                 speed:1000,
                 pauseOnHover:false
+            });
+            $(".slickSlider.productSlider").slick({
+                autoplay:false,
+                autoplaySpeed:2000,
+                arrows:false,
+                dots:false,
+                fade:false,
+                speed:500,
+                pauseOnHover:false
+            });
+
+            $('.slideThumbs').slick({
+                slidesToShow: 3,
+                slidesToScroll: 1,
+                asNavFor: '.slickSlider.productSlider',
+                dots: false,
+                centerMode: false,
+                focusOnSelect: true
             });
         });
     </script>

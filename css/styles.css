@@ -4867,7 +4867,7 @@ a.triggerCats.active i {
   }
 }
 nav.sideBarNav {
-  font-size: 1.1em;
+  font-size: 1.05em;
   max-width: 300px;
   margin-bottom: 2em;
   margin-top: 1em;
@@ -5461,6 +5461,52 @@ a.ctaButton:hover,
     -moz-column-gap: 1em;
     column-gap: 1em;
   }
+}
+.slideThumbsControl {
+  width: 80%;
+  margin: 0px auto;
+}
+.slideThumbs {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.slideThumbLink {
+  display: block;
+  padding: 5px;
+  border-radius: 2px;
+  text-decoration: none;
+  border-bottom: 4px solid rgba(0,0,0,0);
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.slideThumbLink:hover {
+  cursor: pointer;
+}
+div.item.slick-current .slideThumbLink {
+  border-color: #00d4fe !important;
+}
+.slideThumbLink div.imageHolder,
+.cartThumbLink div.imageHolder {
+  background-color: #fff;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 60px;
+  width: auto;
+}
+@media screen and (max-width: 750px) {
+  .slideThumbLink div.imageHolder,
+  .cartThumbLink div.imageHolder {
+    height: 60px;
+  }
+}
+.cartThumbLink {
+  width: 80px;
+}
+.cartThumbLink div.imageHolder {
+  height: 80px;
+  border: 1px solid #0085bb;
+  border-radius: 10px;
 }
 .relative {
   position: relative;

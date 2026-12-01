@@ -428,3 +428,57 @@ a.ctaButton:hover,
     @media phoneRule
         display: flex
         column-gap: 1em
+
+
+
+
+
+
+
+
+
+
+
+
+.slideThumbsControl
+    width: 80%
+    margin:0px auto
+
+.slideThumbs
+    margin-top: 0
+    margin-bottom: 0
+
+.slideThumbLink
+    display: block
+    padding: 5px
+    border-radius: 2px
+    text-decoration: none
+    border-bottom:4px solid rgba(0,0,0,0)
+    margin-left: 10px
+    margin-right: 10px
+    
+
+.slideThumbLink:hover
+    cursor: pointer
+
+div.item.slick-current .slideThumbLink
+    border-color: brand2 !important
+
+.slideThumbLink div.imageHolder,
+.cartThumbLink div.imageHolder
+    background-color: white
+    background-position: center
+    background-repeat: no-repeat
+    background-size: contain
+    height: 60px
+    width: auto
+    @media phoneRule
+        height: 60px
+
+
+.cartThumbLink
+    width: 80px
+.cartThumbLink div.imageHolder
+    height: 80px
+    border:1px solid brand3
+    border-radius: 10px
