@@ -4868,6 +4868,12 @@ a.triggerCats.active i {
 .sideBarNav {
   border: 1px solid #f00;
 }
+.sideBarNav a.activeLink {
+  background-color: #001e8c;
+}
+.sideBarNav a.activeLink i.dot {
+  display: none;
+}
 .icon2 {
   font-size: 120%;
   line-height: 1em;
