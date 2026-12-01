@@ -4865,6 +4865,9 @@ a.triggerCats.active i {
     padding-right: 5vw;
   }
 }
+.sideBarNav {
+  border: 1px solid #f00;
+}
 .icon2 {
   font-size: 120%;
   line-height: 1em;
@@ -5396,6 +5399,15 @@ a.ctaButton:hover,
 }
 .oval h1 {
   margin: 0 !important;
+}
+.dot {
+  font-size: 90%;
+}
+.dot.avgas {
+  color: #f00;
+}
+.dot.jeta1 {
+  color: #000;
 }
 @media screen and (max-width: 750px) {
   .flexMobile {
