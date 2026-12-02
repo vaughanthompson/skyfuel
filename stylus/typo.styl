@@ -745,32 +745,52 @@ nav.sideBarNav
     max-width: 300px
     margin-bottom: 2em
     margin-top: 1em
+    @media phoneRule
+        font-size: 1em
+        max-width: 100%
 nav.sideBarNav a:link,
 nav.sideBarNav a:visited
     color: brand1
+    text-transform: uppercase
+    @media phoneRule
+        display: block
+        width:100%
+        text-transform: none
 nav.sideBarNav a:hover
     color: brand2
 nav.sideBarNav a
     padding: 5px 7px 5px 8px
+    @media phoneRule
+        padding: 14px 7px 8px 0
+        display: block
+        font-weight: 700
+        border-top: 1px solid brand2
 nav.sideBarNav a    
     font-weight: 600
     line-height: 1.4em
 nav.sideBarNav a span
     text-decoration: underline
+    @media phoneRule
+        text-decoration: none !important
 nav.sideBarNav a.activeLink
-    background-color: brand1
-    display: block
-    align-self: stretch
-    padding-top: 7px
-    padding-bottom: 7px
-    clip-path: polygon(
-        0 0%,                 /* Top-left inner corner */
-        calc(100% - 15px) 0%,    /* Top-right inner corner */
-        100% 50%,                /* Right point tip */
-        calc(100% - 15px) 100%,  /* Bottom-right inner corner */
-        0 100%,               /* Bottom-left inner corner */
-        0% 50%                   /* Left point tip */
-    );
+    @media phoneRule
+        color: brand1 !important
+        padding: 14px 7px 8px 0
+    @media dtrigger
+        background-color: brand1
+        display: block
+        align-self: stretch
+        padding-top: 7px
+        padding-bottom: 7px
+        clip-path: polygon(
+            0 0%,                 /* Top-left inner corner */
+            calc(100% - 15px) 0%,    /* Top-right inner corner */
+            100% 50%,                /* Right point tip */
+            calc(100% - 15px) 100%,  /* Bottom-right inner corner */
+            0 100%,               /* Bottom-left inner corner */
+            0% 50%                   /* Left point tip */
+        );
+
 nav.sideBarNav a span
     text-decoration: underline
     margin-right: 1em
