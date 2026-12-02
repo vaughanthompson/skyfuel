@@ -447,7 +447,9 @@ a.ctaButton:hover,
         display: flex
         column-gap: 1em
 
-
+.flexMobile.centerMobile
+    @media phoneRule
+        justify-content: center
 
 
 
@@ -517,3 +519,7 @@ div.item.slick-current .slideThumbLink
     width: 400px
     @media phoneRule
         width: 100%
+
+.productSlider.locations
+    @media phoneRule
+        margin-top: 5vh

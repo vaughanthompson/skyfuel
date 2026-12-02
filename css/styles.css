@@ -5532,6 +5532,14 @@ a.ctaButton:hover,
     column-gap: 1em;
   }
 }
+@media screen and (max-width: 750px) {
+  .flexMobile.centerMobile {
+    -webkit-box-pack: center;
+    -o-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+  }
+}
 .slideThumbsControl {
   width: 80%;
   margin: 0px auto;
@@ -5596,6 +5604,11 @@ div.item.slick-current .slideThumbLink {
   .productSlider.locations,
   .productSlider.locations div.item {
     width: 100%;
+  }
+}
+@media screen and (max-width: 750px) {
+  .productSlider.locations {
+    margin-top: 5vh;
   }
 }
 .relative {
