@@ -5468,6 +5468,11 @@ a.ctaButton:hover,
     height: 30px;
   }
 }
+.oval.small70 {
+  width: 70px;
+  height: 70px;
+  padding: 10px;
+}
 .oval.small150 {
   width: 140px;
   height: 140px;
@@ -5497,6 +5502,24 @@ a.ctaButton:hover,
 }
 .dot.jeta1 {
   color: #000;
+}
+.oval.dot {
+  margin: 5px 5px 5px 0;
+}
+@media screen and (max-width: 750px) {
+  .oval.dot {
+    margin: 5px;
+  }
+}
+.oval.dot.avgas {
+  background-color: #f00;
+  border: none;
+  color: #fff;
+}
+.oval.dot.jeta1 {
+  background-color: #000;
+  border: none;
+  color: #fff;
 }
 @media screen and (max-width: 750px) {
   .flexMobile {
