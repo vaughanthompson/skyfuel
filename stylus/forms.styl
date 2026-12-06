@@ -118,18 +118,20 @@ select,
 input[type=text]:not(.floating__input),
 input[type=email]:not(.floating__input),
 input[type=password]:not(.floating__input),
-textarea:not(.floating__input) {
+textarea:not(.floating__input)
   width: 100%;
   padding:.7em .8em .6em .8em;
   box-sizing: border-box;
   line-height: 1.8em;
-  border-radius:2px;
+  border-radius:10px;
   font-size: 1.2em;
-  border:1px solid rgba(255,255,255,1.0);
+  border:1px solid brand2
   display: inline-block;
   color: rgba(0,0,0,1.0);
-  box-shadow: 0 10px 20px 0px blackAlp15
-}
+  box-shadow: 0 10px 25px 0px blackAlp10
+  @media phoneRule
+    font-size: 1em
+
 textarea {
   min-height: 150px;
 }
@@ -674,3 +676,16 @@ fieldset input[type=password]::placeholder
 
   input.med {width:50% !important;}
 }
+
+
+input:disabled,
+input:disabled:hover
+  background-color: #ccc !important
+  color: #999 !important
+
+
+.validated.good
+  border:1px solid rgb(1, 219, 1) !important
+
+.validated.error
+  border:1px solid red !important

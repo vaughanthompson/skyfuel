@@ -43,10 +43,6 @@
 *
 *
 */
-: rgba(215,
-246,
-255,
-1.0),
 .brand1color {
   color: #001e8c;
 }
@@ -522,13 +518,22 @@ textarea:not(.floating__input) {
   -webkit-box-sizing: border-box;
   box-sizing: border-box;
   line-height: 1.8em;
-  border-radius: 2px;
+  border-radius: 10px;
   font-size: 1.2em;
-  border: 1px solid #fff;
+  border: 1px solid #00d4fe;
   display: inline-block;
   color: #000;
-  -webkit-box-shadow: 0 10px 20px 0px rgba(0,0,0,0.15);
-  box-shadow: 0 10px 20px 0px rgba(0,0,0,0.15);
+  -webkit-box-shadow: 0 10px 25px 0px rgba(0,0,0,0.1);
+  box-shadow: 0 10px 25px 0px rgba(0,0,0,0.1);
+}
+@media screen and (max-width: 750px) {
+  select,
+  input[type=text]:not(.floating__input),
+  input[type=email]:not(.floating__input),
+  input[type=password]:not(.floating__input),
+  textarea:not(.floating__input) {
+    font-size: 1em;
+  }
 }
 textarea {
   min-height: 150px;
@@ -1171,6 +1176,17 @@ fieldset input[type=password]::placeholder {
   input.med {
     width: 50% !important;
   }
+}
+input:disabled,
+input:disabled:hover {
+  background-color: #ccc !important;
+  color: #999 !important;
+}
+.validated.good {
+  border: 1px solid #01db01 !important;
+}
+.validated.error {
+  border: 1px solid #f00 !important;
 }
 /* 
 * layout 
@@ -3202,7 +3218,6 @@ article.basicContent hr {
     padding: 0;
   }
   article.basicContent.revMob div.content section:last-of-type {
-    border-right: 1px solid #0085bb;
     border-radius: 0;
   }
   article.basicContent.revMob.noBorder div.content section:last-of-type {
@@ -3217,12 +3232,12 @@ article.basicContent hr {
 .card > div {
   -webkit-box-shadow: 0 5px 25px 0px rgba(0,0,0,0.15);
   box-shadow: 0 5px 25px 0px rgba(0,0,0,0.15);
-  border: 1px solid;
-  border-bottom-color: #f1f1f1;
-  border-right-color: #f1f1f1;
-  border-left-color: #fff;
-  border-top-color: #fff;
-  background-color: #fefefe;
+  border: 1px solid #fff;
+/*border-bottom-color: #f1f1f1
+    border-right-color: #f1f1f1
+    border-left-color: white
+    border-top-color: white*/
+  background-color: #fff;
   padding: 1.5vw 1.5vw;
 }
 @media screen and (max-width: 750px) {
@@ -3233,15 +3248,25 @@ article.basicContent hr {
     border: none;
   }
 }
+.card.address > div {
+  border: 1px solid #00d4fe;
+  background-color: #d7f6ff;
+}
+@media screen and (max-width: 750px) {
+  .card.address > div {
+    border: none;
+    background: none;
+  }
+}
 .card > div:first-of-type {
-  border-radius: 20px 20px 0 0;
+  border-radius: 10px 10px 0 0;
 }
 .card > div:last-of-type {
-  border-radius: 0 0 20px 20px;
+  border-radius: 0 0 10px 10px;
 }
 .card > div:nth-child(1):nth-last-child(1),
 .card > div:nth-child(1):nth-last-child(1) ~ div {
-  border-radius: 20px 20px 20px 20px;
+  border-radius: 10px;
 }
 @media screen and (max-width: 750px) {
   .card > div.brand9bg {
@@ -3307,7 +3332,7 @@ table.listItems tbody td {
 }
 @media screen and (max-width: 750px) {
   table.listItems tbody tr td:last-of-type {
-    border-bottom: 1px solid #001e8c;
+    border-bottom: 1px solid #00d4fe;
     padding-bottom: 10vw;
     padding-top: 5vw;
     margin-bottom: 3vw;
@@ -3318,6 +3343,7 @@ table.listItems tbody td {
   table.listItems.cart td div.forms {
     position: absolute;
     right: 0;
+    z-index: 1;
   }
 }
 @media screen and (max-width: 750px) {
@@ -3368,7 +3394,7 @@ table.listItems tr:last-of-type td {
 }
 @media screen and (max-width: 750px) {
   table.listItems.summaryTable tr:last-of-type td:last-child {
-    border-bottom: 4px solid #001e8c;
+    border-bottom: 4px solid #00d4fe;
     padding-bottom: 10vw;
   }
 }
@@ -4049,6 +4075,7 @@ table.listItems a:link,
 table.listItems a:visited {
   padding: 0;
   font-size: 1em;
+  text-decoration: underline;
 }
 ul.rowItem .ctaButton,
 table.listItems .ctaButton {
@@ -4103,13 +4130,15 @@ a.redLink:visited {
   text-decoration: underline !important;
 }
 body header a:link,
-body header a:visited {
+body header a:visited,
+#navHeader a:link,
+#navHeader a:visited {
   color: #00d4fe;
+  text-decoration: none;
 }
 a:link,
 a:visited {
   color: #001e8c;
-  text-decoration: none;
   -webkit-transition: 0.5s;
   transition: 0.5s;
 }
@@ -4134,11 +4163,6 @@ ul li {
   padding-bottom: 0;
   padding-top: 0.5em;
   padding-right: 1em;
-}
-@media screen and (max-width: 750px) {
-  ul li {
-    list-style-type: none;
-  }
 }
 ul li:last-child {
   border-bottom: none;
@@ -4835,6 +4859,7 @@ a.triggerCats,
   display: block;
   font-weight: 700;
   border-top: 1px solid #00d4fe;
+  text-decoration: none;
 }
 .inpageNav a {
   padding: 1.1em 1em 0.1em 0;

@@ -129,6 +129,7 @@ ul.rowItem a:link, ul.rowItem a:visited,
 table.listItems a:link, table.listItems a:visited
     padding: 0
     font-size: 1em
+    text-decoration: underline
 
 ul.rowItem .ctaButton,
 table.listItems .ctaButton
@@ -175,8 +176,11 @@ a.redLink:visited
     text-decoration: underline !important
 
 body header a:link,
-body header a:visited
+body header a:visited,
+#navHeader a:link,
+#navHeader a:visited
     color: brand2
+    text-decoration: none
 
 
 
@@ -184,7 +188,7 @@ body header a:visited
     // typo defaults
 a:link, a:visited
     color: brand1
-    text-decoration: none
+    //text-decoration: none
     transition: 0.5s
 a:hover
     color: brand1
@@ -224,7 +228,7 @@ ul li
     padding-top: 0.5em
     padding-right: 1em
     @media phoneRule
-        list-style-type: none
+        //list-style-type: none
     //border-bottom: 1px solid brand2
 ul li:last-child
     border-bottom: none
@@ -704,6 +708,7 @@ a.triggerCats,
     display: block
     font-weight: 700
     border-top: 1px solid brand2
+    text-decoration: none
 .inpageNav a
     padding: 1.1em 1em 0.1em 0 
     margin: 1em 0

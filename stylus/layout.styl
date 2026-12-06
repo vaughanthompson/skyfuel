@@ -1311,7 +1311,7 @@ article.basicContent hr
         padding: 0
         
     article.basicContent.revMob div.content section:last-of-type
-        border-right: 1px solid brand3
+        // border-right: 1px solid brand3
         border-radius: 0
     article.basicContent.revMob.noBorder div.content section:last-of-type
         border-right: none
@@ -1326,27 +1326,32 @@ article.basicContent hr
 /* card stylying */
 .card > div
     box-shadow: 0 5px 25px 0px blackAlp15
-    border: 1px solid
-    border-bottom-color: #f1f1f1
+    border: 1px solid white
+    /*border-bottom-color: #f1f1f1
     border-right-color: #f1f1f1
     border-left-color: white
-    border-top-color: white
-    background-color: #fefefe
+    border-top-color: white*/
+    background-color: white
     padding: padStd padStd
     @media phoneRule
         padding: 0
         box-shadow: none
         border: none
-
+.card.address > div
+    border: 1px solid brand2
+    background-color: brand2Alp50
+    @media phoneRule
+        border: none
+        background: none
 .card > div:first-of-type
-    border-radius: 20px 20px 0 0
+    border-radius: 10px 10px 0 0
 
 .card > div:last-of-type
-    border-radius: 0 0 20px 20px
+    border-radius: 0 0 10px 10px
 
 .card > div:nth-child(1):nth-last-child(1),
 .card > div:nth-child(1):nth-last-child(1) ~ div
-    border-radius: 20px 20px 20px 20px
+    border-radius: 10px
 
 .card > div.brand9bg
     @media phoneRule
@@ -1397,7 +1402,7 @@ table.listItems tbody tr td:first-of-type
         margin-top: 0
 table.listItems tbody tr td:last-of-type
     @media phoneRule
-        border-bottom: 1px solid brand1
+        border-bottom: 1px solid brand2
         padding-bottom: padXL
         padding-top: padL
         margin-bottom: marM
@@ -1406,6 +1411,7 @@ table.listItems.cart td div.forms
     @media phoneRule
         position: absolute
         right: 0
+        z-index 1
 table.listItems.cart td br
     @media phoneRule
         //{test}
@@ -1442,7 +1448,7 @@ table.listItems tbody td:last-child
         border-bottom: none
 table.listItems.summaryTable tr:last-of-type td:last-child
     @media phoneRule
-        border-bottom: 4px solid brand1 
+        border-bottom: 4px solid brand2 
         padding-bottom: padXL
 
 /* checkout custom */
