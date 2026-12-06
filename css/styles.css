@@ -3958,6 +3958,10 @@ a:active {
 #cNav.alt nav a:visited:not(.ctaButton) {
   color: #fff;
 }
+a.onTop {
+  position: relative;
+  z-index: 1000;
+}
 ul a:link,
 ul a:visited {
   color: #001e8c;
@@ -4790,7 +4794,7 @@ body > footer a.activeLink {
     font-size: 3vw;
     letter-spacing: -0.03em;
     line-height: 1em;
-    margin-bottom: 0.4em !important;
+    margin-bottom: 0.2em !important;
     left: -0.15vw;
   }
   .vh3 {
@@ -5272,6 +5276,11 @@ a.ctaButton:hover,
   border-radius: 0;
   display: inline-block;
 }
+.ctaMinimal.ctaMinimalBack {
+  padding-right: 0;
+  padding-left: 0;
+  margin-left: 0;
+}
 .ctaMinimal.rev,
 .ctaMinimal.rev:visited {
   color: #fff;
@@ -5298,6 +5307,20 @@ a.ctaButton:hover,
   transition: 0.2s;
   font-size: 1.1em;
   color: #0085bb;
+}
+.ctaMinimal.ctaMinimalBack::after {
+  content: "";
+}
+.ctaMinimal.ctaMinimalBack::before {
+  font-family: 'icomoon';
+  content: "\edfd";
+  position: relative;
+  right: 0;
+  bottom: -5px;
+  -webkit-transition: 0.2s;
+  transition: 0.2s;
+  font-size: 1.5em;
+  color: #00d4fe;
 }
 .ctaMinimal.rev::after {
   color: #00d4fe;

@@ -230,6 +230,11 @@ a.ctaButton:hover,
     border-radius: 0;
     display: inline-block
 }
+.ctaMinimal.ctaMinimalBack {
+    padding-right: 0;
+    padding-left: 0;
+    margin-left: 0
+    }
 .ctaMinimal.rev,
 .ctaMinimal.rev:visited
     color: white
@@ -254,6 +259,20 @@ a.ctaButton:hover,
     transition: 0.2s;
     font-size: 1.1em
     color: brand3
+}
+.ctaMinimal.ctaMinimalBack::after {
+    content: "";
+    
+}
+.ctaMinimal.ctaMinimalBack::before {
+    font-family: 'icomoon';
+    content: "\edfd";
+    position: relative;
+    right: 0;
+    bottom: -5px;
+    transition: 0.2s;
+    font-size: 1.5em
+    color: brand2
 }
 .ctaMinimal.rev::after
     color: brand2
