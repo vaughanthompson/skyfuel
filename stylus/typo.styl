@@ -235,6 +235,15 @@ ul li
     @media phoneRule
         //list-style-type: none
     //border-bottom: 1px solid brand2
+.descriptionContent ul li
+    @media phoneRule
+        list-style-type: none
+.descriptionContent p strong 
+    @media phoneRule
+        display: block
+        margin-top: 2em
+        font-size: 1.2em
+        color: brand1
 ul li:last-child
     border-bottom: none
 /*ul li:first-child
@@ -740,6 +749,8 @@ a.triggerCats.active i
         padding-top: 0
     article.shopCat
         display: none
+    article.shopCat.related
+        display: block
 
 @media phoneRule
     div.hideMobileContent

@@ -2579,6 +2579,9 @@ i.toggleIcon.upDown:before {
   div.catList {
     margin-bottom: 20vw;
   }
+  .related div.catList {
+    margin-bottom: 0;
+  }
   .catItem h6 {
     font-weight: 700;
   }
@@ -4176,6 +4179,19 @@ ul li {
   padding-top: 0.5em;
   padding-right: 1em;
 }
+@media screen and (max-width: 750px) {
+  .descriptionContent ul li {
+    list-style-type: none;
+  }
+}
+@media screen and (max-width: 750px) {
+  .descriptionContent p strong {
+    display: block;
+    margin-top: 2em;
+    font-size: 1.2em;
+    color: #001e8c;
+  }
+}
 ul li:last-child {
   border-bottom: none;
 }
@@ -4903,6 +4919,9 @@ a.triggerCats.active i {
   article.shopCat {
     display: none;
   }
+  article.shopCat.related {
+    display: block;
+  }
 }
 @media screen and (max-width: 750px) {
   div.hideMobileContent {
@@ -5336,10 +5355,6 @@ a.ctaButton:hover,
   color: #00d4fe;
 }
 .shopWidget {
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: box;
-  display: flex;
   -webkit-box-align: end;
   -o-box-align: end;
   -ms-flex-align: end;
@@ -5421,7 +5436,7 @@ a.ctaButton:hover,
     font-size: 1.2em;
   }
 }
-.shopWidget.hasOffer h2 span.price {
+.shopWidget.hasOffer .discountP {
   color: #00d4fe;
 }
 .shopWidget.outofstock h2 span.price {

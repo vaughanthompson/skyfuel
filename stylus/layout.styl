@@ -869,6 +869,8 @@ i.toggleIcon.upDown:before
         margin: marL 0 marXL 0
     div.catList
         margin-bottom: marXL*2
+    .related div.catList
+        margin-bottom: 0
     .catItem h6
         font-weight: 700
     div.imageThumb
@@ -997,6 +999,9 @@ div.catList p.alsoBought
         grid-auto-flow: row dense
         grid-auto-rows: min-content
         justify-content: flex-start
+    /*div.catList.related div.catGroup
+        grid-template-columns: repeat(auto-fit, minmax(20%, 18vw) )
+        justify-content: center */
     div.catList .catItem
         flex:0 1 16vw
     div.catList.bundles div.catGroup
