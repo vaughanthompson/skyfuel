@@ -1365,14 +1365,14 @@ article.basicContent hr
         display: inline
 
 table.listItems
-    font-size:1.1em
+    font-size:1em
     width: 100%
 
 
 
 table.listItems td
     padding: 10px
-    border-bottom: 1px solid brand3
+    border-bottom: 1px solid brand2
 table.listItems.cart td
     padding: 5px 10px
     border: none
@@ -1383,6 +1383,10 @@ table.listItems.cart td
 table.listItems thead
     @media phoneRule
         display: none
+table.listItems thead td
+    border-bottom: 5px solid brand2
+    font-weight: 600
+    
 table.listItems tbody td
     padding: 20px 10px
     @media phoneRule
@@ -1416,7 +1420,7 @@ table.listItems.cart td br
     @media phoneRule
         //{test}
         display: none
-table.listItems tr:last-of-type td
+table.listItems tbody tr:last-of-type td
     border-bottom: none  
 
 table.listItems tbody td:last-child

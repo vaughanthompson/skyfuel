@@ -188,6 +188,9 @@ hr.small {
 .noPad {
   padding: 0 !important;
 }
+.noMargin {
+  margin: 0 !important;
+}
 .borderRadius {
   border-radius: 20px 0;
 }
@@ -3285,12 +3288,12 @@ article.basicContent hr {
   }
 }
 table.listItems {
-  font-size: 1.1em;
+  font-size: 1em;
   width: 100%;
 }
 table.listItems td {
   padding: 10px;
-  border-bottom: 1px solid #0085bb;
+  border-bottom: 1px solid #00d4fe;
 }
 table.listItems.cart td {
   padding: 5px 10px;
@@ -3307,6 +3310,10 @@ table.listItems.cart td {
   table.listItems thead {
     display: none;
   }
+}
+table.listItems thead td {
+  border-bottom: 5px solid #00d4fe;
+  font-weight: 600;
 }
 table.listItems tbody td {
   padding: 20px 10px;
@@ -3351,7 +3358,7 @@ table.listItems tbody td {
     display: none;
   }
 }
-table.listItems tr:last-of-type td {
+table.listItems tbody tr:last-of-type td {
   border-bottom: none;
 }
 @media screen and (min-width: 750px) {
@@ -3958,6 +3965,7 @@ ul a:visited {
   padding: 0.9vw 0 0 0;
   letter-spacing: 0;
   display: inline-block;
+  font-weight: 600;
 }
 nav a:link {
   font-weight: 600;
@@ -5825,8 +5833,8 @@ div.item.slick-current .slideThumbLink {
 }
 @media screen and (min-width: 1100px) {
   .bannerContent {
-    padding-left: 10vw;
-    padding-right: 10vw;
+    padding-left: 11vw;
+    padding-right: 11vw;
   }
   .subHeroBanner .bannerContent {
     padding-left: 5vw;
@@ -5839,8 +5847,8 @@ div.item.slick-current .slideThumbLink {
 }
 @media screen and (min-width: 2100px) {
   .bannerContent {
-    padding-left: 3vw;
-    padding-right: 3vw;
+    padding-left: 1.5vw;
+    padding-right: 1.5vw;
     max-width: 2000px;
     margin-left: auto !important;
     margin-right: auto !important;
