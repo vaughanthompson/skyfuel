@@ -3285,6 +3285,15 @@ article.basicContent hr {
     background: none;
   }
 }
+.card.highlight > div {
+  border: 1px solid #00d4fe;
+  background-color: #d7f6ff;
+}
+@media screen and (max-width: 750px) {
+  .card.highlight > div {
+    padding: 3vw 3vw;
+  }
+}
 .card > div:first-of-type {
   border-radius: 10px 10px 0 0;
 }
@@ -3953,6 +3962,16 @@ article.content.padXS {
     margin-bottom: 2em;
   }
 }
+@media screen and (max-width: 750px) {
+  .colReverse {
+    -webkit-box-direction: reverse;
+    -o-box-direction: reverse;
+    -webkit-box-orient: vertical;
+    -o-box-orient: vertical;
+    -ms-flex-direction: column-reverse !important;
+    flex-direction: column-reverse !important;
+  }
+}
 /* 
 * typography 
 */
@@ -3990,10 +4009,8 @@ ul a:link,
 ul a:visited {
   color: #001e8c;
   text-decoration: none;
-  padding: 0.9vw 0 0 0;
   letter-spacing: 0;
   display: inline-block;
-  font-weight: 600;
 }
 nav a:link {
   font-weight: 600;

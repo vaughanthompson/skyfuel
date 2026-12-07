@@ -1355,12 +1355,18 @@ article.basicContent hr
         padding: 0
         box-shadow: none
         border: none
+
 .card.address > div
     border: 1px solid brand2
     background-color: brand2Alp50
     @media phoneRule
         border: none
         background: none
+.card.highlight > div
+    border: 1px solid brand2
+    background-color: brand2Alp50
+    @media phoneRule
+        padding: padM padM
 .card > div:first-of-type
     border-radius: 10px 10px 0 0
 
@@ -1782,3 +1788,7 @@ article.content section > div.gridRows.noGap div.gridItem
     @media phoneRule
         padding: padL !important
         margin-bottom: 2em
+
+.colReverse
+    @media phoneRule
+        flex-direction: column-reverse !important
