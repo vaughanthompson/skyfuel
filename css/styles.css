@@ -2800,6 +2800,24 @@ div.catGroup .catItem {
   justify-content: space-between;
   position: relative;
 }
+div.catList div.catGroup.bordered {
+  grid-template-columns: repeat(auto-fit, minmax(20%, 18vw));
+  -webkit-box-pack: center;
+  -o-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  grid-column-gap: 2em;
+  grid-row-gap: 2em;
+}
+div.catList div.catGroup.bordered .catItem {
+  border: 1px solid #00d4fe;
+  padding: 1.5vw 0.9vw 1.5vw 0.9vw;
+}
+@media screen and (max-width: 750px) {
+  div.catList div.catGroup.bordered .catItem {
+    padding: 5vw 3vw;
+  }
+}
 @media screen and (min-width: 1100px) {
   div.catGroup .catItem:hover {
     -webkit-transform: translateY(-0.4em);

@@ -1029,6 +1029,17 @@ div.catGroup .catItem
     position: relative
     //text-align: center
 
+div.catList div.catGroup.bordered
+    grid-template-columns: repeat(auto-fit, minmax(20%, 18vw) )
+    justify-content: center
+    grid-column-gap: 2em;
+    grid-row-gap:2em;
+    
+div.catList div.catGroup.bordered .catItem
+    border: 1px solid brand2
+    padding: padStd padXS padStd padXS
+    @media phoneRule
+        padding: padL padM
 
 @media dtrigger and (pointer: fine)
     div.catGroup .catItem:hover
