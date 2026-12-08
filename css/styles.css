@@ -5056,6 +5056,9 @@ nav.sideBarNav a.activeLink span {
 nav.sideBarNav a.activeLink i.dot {
   display: none;
 }
+nav.sideBarNav a {
+  text-decoration: none !important;
+}
 footer nav a i {
   padding-left: 3px;
   text-decoration: none !important;
